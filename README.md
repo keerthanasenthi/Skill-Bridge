@@ -81,9 +81,6 @@ npm run dev
 - Tested learning task management.
 - Validated API responses and error handling.
 
-## Screenshots
-
-Add screenshots of the application dashboard, assessment page, skill analysis and learning roadmap here.
 
 ## AI Development Tool Usage
 
